@@ -1,17 +1,74 @@
 version = 1
-generated_at = "2026-11-13T05:52:55.759325694Z"
+generated_at = "2026-12-12T14:13:46.552223502Z"
 
 [[tool]]
 name = "python"
 vendor = "cpython"
-default_version = "3.15.2"
+default_version = "3.15.3"
+
+[[tool.version]]
+ver = "3.15.3"
+platform = "macos"
+arch = "arm64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "2e5873741d304c5fabb56083789af1888fd2a8320cc231ab4dbeb7a131b74253"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.15.3"
+platform = "macos"
+arch = "x64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "87cf3f994b41ba560481de1d1adc3be29d6787ba72ef72ed3728c8482836e7f4"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.15.3"
+platform = "linux"
+arch = "arm64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "c35f99d7b67efd4d1c76d610f0d72752bcd42d6f00bf59d141b3118e0dc270f7"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.15.3"
+platform = "linux"
+arch = "x64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "aa9a9d591b566a524547a894752c152762b2d91dc02a3e0096a5d1fd9efa69d6"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.15.3"
+platform = "windows"
+arch = "x64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "e8f5df071e63c46e336dc5f839348b3e8c59c2f1b995574d197660b18d85849b"
+format = "tar.gz"
+bin_paths = ["python/python.exe"]
 
 [[tool.version]]
 ver = "3.15.2"
 platform = "macos"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2%2B20261026-aarch64-apple-darwin-install_only.tar.gz"
-sha256 = "285a6b924713bec9c1cdf442ba5ebfbafbab070060b34d607c30546b758e64a6"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "ca5a25ce351817d7c6fcc7c2f2c327ec28c540f728d2a5c8b4e380ed92c68936"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -22,8 +79,8 @@ bin_paths = [
 ver = "3.15.2"
 platform = "macos"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2%2B20261026-x86_64-apple-darwin-install_only.tar.gz"
-sha256 = "c09fb50147ca9743a6d21e765d6243d8a21da04aed2d83b74f5a5c164d8d85bc"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "3b02a3d29d7ca1260228b644a04c19ee1e22d26e69133365db8b94ebacfef4b7"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -34,8 +91,8 @@ bin_paths = [
 ver = "3.15.2"
 platform = "linux"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2%2B20261026-aarch64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "6fc73e8a4c80a65d2a0ed21535c65383f7b9f96bb58a5f40ed035bd7ee318616"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "f0d81c7a7490c51676e44462c9630ceb9bed6298af6cfcdb0c05c1c798c971e6"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -46,8 +103,8 @@ bin_paths = [
 ver = "3.15.2"
 platform = "linux"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2%2B20261026-x86_64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "08d4ae9024a7cfbd3b70e559241afa2571cd3208d7bd5f96f88e0080dd4092aa"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "9fbcb18c390909c3f30542d097a14443bee7a5c678d4b06b5b63cc7a9af624d3"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -58,8 +115,8 @@ bin_paths = [
 ver = "3.15.2"
 platform = "windows"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.15.2%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
-sha256 = "17769f04c4c8c228e9fb838a37d92f6a6401b170c5cd27fb3073f233f73bb2f9"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2%2B20261124-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "7e46b25f73bda26d6e9f4b711e2a51bb7fcd0f6798d76ba07d37655e308c3346"
 format = "tar.gz"
 bin_paths = ["python/python.exe"]
 
@@ -178,11 +235,68 @@ format = "tar.gz"
 bin_paths = ["python/python.exe"]
 
 [[tool.version]]
+ver = "3.14.11"
+platform = "macos"
+arch = "arm64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "0833946de9b63740c246914fefeb32c2b9a1e990fee1d14ebb32bc2434b6d45c"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.14.11"
+platform = "macos"
+arch = "x64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "d9f7f03fe88927dea375902fe779130140fefe5d4dcdf65cdc7875cc1268f0ac"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.14.11"
+platform = "linux"
+arch = "arm64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "93cecc99506d9eea155aa4aa9e960209d5e68166ee5b39a128a4739514b5c7a1"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.14.11"
+platform = "linux"
+arch = "x64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "042d35ca441d37afc253fd45f4fd73304b76f37f7d94029d6d40811ba0fee144"
+format = "tar.gz"
+bin_paths = [
+    "python/bin/python",
+    "python/bin/python3",
+]
+
+[[tool.version]]
+ver = "3.14.11"
+platform = "windows"
+arch = "x64"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "4e132ba11ce0c74f79a6863a4d865c79ef17a4a8b5379b1732869af916b5ce49"
+format = "tar.gz"
+bin_paths = ["python/python.exe"]
+
+[[tool.version]]
 ver = "3.14.10"
 platform = "macos"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-aarch64-apple-darwin-install_only.tar.gz"
-sha256 = "30a18bcb9ab75e485b4bf4e5d783dde165571e7e42c56dff47a2d2c5345183a4"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10%2B20261124-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "4fc4f7f83df874d623ae6aa700d6024a10bc7c401ef35df8b1117778616ec420"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -193,8 +307,8 @@ bin_paths = [
 ver = "3.14.10"
 platform = "macos"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-x86_64-apple-darwin-install_only.tar.gz"
-sha256 = "01cedae5d4a66ac570e13cb35fa570d0e79ba8e9affd4518a5d85b6c2b98ff10"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10%2B20261124-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "2a0d2817398655c545e0e1005f18b41c7909822a8638d8ccef03f10430cc220c"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -205,8 +319,8 @@ bin_paths = [
 ver = "3.14.10"
 platform = "linux"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-aarch64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "dcc31ce7b9ddbbffac160da7fff0cc069054f43eca52382a7d0eebf94e985b88"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10%2B20261124-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "4a5d38d83b7cab3b1ee53b9fe398ba5bf43d737acca4f7bc06b9deb6ac0e7405"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -217,8 +331,8 @@ bin_paths = [
 ver = "3.14.10"
 platform = "linux"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-x86_64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "1b38024924eb7f4cf0cab45d7b871d1f1991354190fccd2625ac7529a43786e2"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10%2B20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "bfa2f9fe1691f14a98c37e206641058ad7116db117ac924fdcab744987107ad8"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -229,8 +343,8 @@ bin_paths = [
 ver = "3.14.10"
 platform = "windows"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
-sha256 = "98bbe6a0d798bcbad142e96e5930a330e4dc407638e898b515c51eb73a27580d"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10%2B20261124-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "b062f2d8879a72b3d624697534aa8f736bf5eaf200ffbb1274602891a0e9e964"
 format = "tar.gz"
 bin_paths = ["python/python.exe"]
 
@@ -694,8 +808,8 @@ bin_paths = ["python/python.exe"]
 ver = "3.13.18"
 platform = "macos"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-aarch64-apple-darwin-install_only.tar.gz"
-sha256 = "e5af2fde6a937a0e0c795a0c595c4efb70578d57463a2657c819992b9b9acbac"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "ae7030747b3daddea6925f4e270918c5d977f0347fe5d03adae94ce3a630ed74"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -706,8 +820,8 @@ bin_paths = [
 ver = "3.13.18"
 platform = "macos"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-x86_64-apple-darwin-install_only.tar.gz"
-sha256 = "708be9e7df297f68bdae589ea9e62a621db5abe7708f79e851c41410347452d1"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "0c3b06cbceff2c45077eb81718e604893401365a394f16a7ac380e92ce150e41"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -718,8 +832,8 @@ bin_paths = [
 ver = "3.13.18"
 platform = "linux"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-aarch64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "b48451865bde9a39e2f3e71d7fdcbf1f32615f50f24d78dc50d04ede6501cf81"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "5f1318c691661c0d65368c4dbc13cde8cb87757252cbc0c2d6fd828a23b8a522"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -730,8 +844,8 @@ bin_paths = [
 ver = "3.13.18"
 platform = "linux"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-x86_64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "126343c54daff4068efc1ac269518d0cc202d57857794948103dd1454e8881be"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "86ed5fcc8f99d3d85dad7336af68e914d9ce3559dc760dd6cf1f2d06df6601d5"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -742,8 +856,8 @@ bin_paths = [
 ver = "3.13.18"
 platform = "windows"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
-sha256 = "ebe90cc1dce2dd2d7afa1f0aa9b6c269c7c0174aeabdc6a801381602b7283424"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "9c22438c8f107dc88505394a87a61aab3504d33d1ce4e22eb177381e5e9b244f"
 format = "tar.gz"
 bin_paths = ["python/python.exe"]
 
@@ -1150,8 +1264,8 @@ bin_paths = ["python/python.exe"]
 ver = "3.12.16"
 platform = "macos"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-aarch64-apple-darwin-install_only.tar.gz"
-sha256 = "fbf4afef53c2a6b72bb741bc06d5671a9dfaf87bd84e5aa73ac9b3d0d589f14e"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16%2B20261124-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "431b99a9c2cdd37ad9b06e425be0e520d2dbce0552abe454257abef592fe3634"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1162,8 +1276,8 @@ bin_paths = [
 ver = "3.12.16"
 platform = "macos"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-apple-darwin-install_only.tar.gz"
-sha256 = "a962e47df522889eaa7ff0d6a56203f1079f68aabb65ffdbe8455f362bc769f3"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16%2B20261124-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "ccce24cfd3f56f62561d2c9480fcc567ca3a9bac68450cd73e11aeb631befa1f"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1174,8 +1288,8 @@ bin_paths = [
 ver = "3.12.16"
 platform = "linux"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-aarch64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "a945427411dc6851a1393533b74a4a1ac434321ae397f2ec69897a9b4fde032b"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16%2B20261124-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "2e6b3576f96d5b8861e4c265ea6db3d19eb24027bbd6c22f044544989444b20b"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1186,8 +1300,8 @@ bin_paths = [
 ver = "3.12.16"
 platform = "linux"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "6a79e922e50006b601f29e688407659da1c2b86ebcd4e9c7254cf234be8b89de"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16%2B20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "6774c7f49ee21c1723f7ac91961a5bf9f3ee3ae6e4d82ff58bd358958b546461"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1198,8 +1312,8 @@ bin_paths = [
 ver = "3.12.16"
 platform = "windows"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
-sha256 = "590dfcbe3a34c07301e6332e13e2188b98655cd072b08afa45a7998dc4c22bc5"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16%2B20261124-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "8152ff5b6c6c044ddbbaa3531dda59cb9ce5bd6cb670d4c9ac2e3ab91afa8778"
 format = "tar.gz"
 bin_paths = ["python/python.exe"]
 
@@ -1435,8 +1549,8 @@ bin_paths = ["python/python.exe"]
 ver = "3.11.18"
 platform = "macos"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.11.18%2B20261026-aarch64-apple-darwin-install_only.tar.gz"
-sha256 = "cba3455e18516fbe8668cff2820c9b6a53447c552d612443c2b2fb60d390a908"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.11.18%2B20261124-aarch64-apple-darwin-install_only.tar.gz"
+sha256 = "89ce773f5eb6f072ceea3a30d86258ecd5d02ea0f8e87fda0b940b9067aebf81"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1447,8 +1561,8 @@ bin_paths = [
 ver = "3.11.18"
 platform = "macos"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.11.18%2B20261026-x86_64-apple-darwin-install_only.tar.gz"
-sha256 = "a85474bcc78a98ca6b0070d8d615b0494b912b960239e6f18cc12d648f2dc270"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.11.18%2B20261124-x86_64-apple-darwin-install_only.tar.gz"
+sha256 = "0ed706ae7467b9e6e3df827c2fb4043d6022aa8fa9f5cd9fb4b436ef4eb06ecf"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1459,8 +1573,8 @@ bin_paths = [
 ver = "3.11.18"
 platform = "linux"
 arch = "arm64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.11.18%2B20261026-aarch64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "a344c887b04a309f292cac1ef7c7a85e39e11932ec301d635258c569d830861b"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.11.18%2B20261124-aarch64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "27ebaf6273019745f29dbaaa318d9e3686cc89dbfe6405c15b4667db40847819"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1471,8 +1585,8 @@ bin_paths = [
 ver = "3.11.18"
 platform = "linux"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.11.18%2B20261026-x86_64-unknown-linux-gnu-install_only.tar.gz"
-sha256 = "a87ee63646c8f8438b7af3954b2135ed2af91d033c631f12a8f20af903046d06"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.11.18%2B20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+sha256 = "ef0764e884b5e123692281b91bf388f8ebfd0afb41d6a212bb4f2779e51abf0e"
 format = "tar.gz"
 bin_paths = [
     "python/bin/python",
@@ -1483,8 +1597,8 @@ bin_paths = [
 ver = "3.11.18"
 platform = "windows"
 arch = "x64"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.11.18%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
-sha256 = "75cb501dc11c7b55c6b447c58e4910bce5b1f609f1017328b4f3a858dfaf5428"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.11.18%2B20261124-x86_64-pc-windows-msvc-install_only.tar.gz"
+sha256 = "3e4a35e3c238e5090d36bf95c041d9052bc82d6e298cb912ba7f70f6c66cf81a"
 format = "tar.gz"
 bin_paths = ["python/python.exe"]
 

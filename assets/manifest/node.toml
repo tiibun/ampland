@@ -1,10 +1,75 @@
 version = 1
-generated_at = "2026-12-04T00:31:43.749527565Z"
+generated_at = "2026-12-12T14:13:46.552223502Z"
 
 [[tool]]
 name = "node"
 vendor = "nodejs"
-default_version = "26.14.0"
+default_version = "26.15.0"
+
+[[tool.version]]
+ver = "26.15.0"
+platform = "macos"
+arch = "arm64"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
+sha256 = "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
+format = "tar.gz"
+bin_paths = [
+    "node-v26.15.0-darwin-arm64/bin/node",
+    "node-v26.15.0-darwin-arm64/bin/npm",
+    "node-v26.15.0-darwin-arm64/bin/npx",
+]
+
+[[tool.version]]
+ver = "26.15.0"
+platform = "macos"
+arch = "x64"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-x64.tar.gz"
+sha256 = "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06"
+format = "tar.gz"
+bin_paths = [
+    "node-v26.15.0-darwin-x64/bin/node",
+    "node-v26.15.0-darwin-x64/bin/npm",
+    "node-v26.15.0-darwin-x64/bin/npx",
+]
+
+[[tool.version]]
+ver = "26.15.0"
+platform = "linux"
+arch = "arm64"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.xz"
+sha256 = "9e5b85bcf94d014fa1790a3215f9d72974ad5832fa9f9b9459fa01d415fd30af"
+format = "tar.xz"
+bin_paths = [
+    "node-v26.15.0-linux-arm64/bin/node",
+    "node-v26.15.0-linux-arm64/bin/npm",
+    "node-v26.15.0-linux-arm64/bin/npx",
+]
+
+[[tool.version]]
+ver = "26.15.0"
+platform = "linux"
+arch = "x64"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz"
+sha256 = "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6"
+format = "tar.xz"
+bin_paths = [
+    "node-v26.15.0-linux-x64/bin/node",
+    "node-v26.15.0-linux-x64/bin/npm",
+    "node-v26.15.0-linux-x64/bin/npx",
+]
+
+[[tool.version]]
+ver = "26.15.0"
+platform = "windows"
+arch = "x64"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip"
+sha256 = "879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53"
+format = "zip"
+bin_paths = [
+    "node-v26.15.0-win-x64/node.exe",
+    "node-v26.15.0-win-x64/npm.cmd",
+    "node-v26.15.0-win-x64/npx.cmd",
+]
 
 [[tool.version]]
 ver = "26.14.0"
@@ -2347,6 +2412,71 @@ bin_paths = [
 ]
 
 [[tool.version]]
+ver = "24.24.0"
+platform = "macos"
+arch = "arm64"
+url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz"
+sha256 = "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14"
+format = "tar.gz"
+bin_paths = [
+    "node-v24.24.0-darwin-arm64/bin/node",
+    "node-v24.24.0-darwin-arm64/bin/npm",
+    "node-v24.24.0-darwin-arm64/bin/npx",
+]
+
+[[tool.version]]
+ver = "24.24.0"
+platform = "macos"
+arch = "x64"
+url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz"
+sha256 = "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272"
+format = "tar.gz"
+bin_paths = [
+    "node-v24.24.0-darwin-x64/bin/node",
+    "node-v24.24.0-darwin-x64/bin/npm",
+    "node-v24.24.0-darwin-x64/bin/npx",
+]
+
+[[tool.version]]
+ver = "24.24.0"
+platform = "linux"
+arch = "arm64"
+url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.xz"
+sha256 = "1d72b6c0f94bed300f455af7a57c373b1b899cf6768c51176b336a200db5de31"
+format = "tar.xz"
+bin_paths = [
+    "node-v24.24.0-linux-arm64/bin/node",
+    "node-v24.24.0-linux-arm64/bin/npm",
+    "node-v24.24.0-linux-arm64/bin/npx",
+]
+
+[[tool.version]]
+ver = "24.24.0"
+platform = "linux"
+arch = "x64"
+url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz"
+sha256 = "e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17"
+format = "tar.xz"
+bin_paths = [
+    "node-v24.24.0-linux-x64/bin/node",
+    "node-v24.24.0-linux-x64/bin/npm",
+    "node-v24.24.0-linux-x64/bin/npx",
+]
+
+[[tool.version]]
+ver = "24.24.0"
+platform = "windows"
+arch = "x64"
+url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip"
+sha256 = "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc"
+format = "zip"
+bin_paths = [
+    "node-v24.24.0-win-x64/node.exe",
+    "node-v24.24.0-win-x64/npm.cmd",
+    "node-v24.24.0-win-x64/npx.cmd",
+]
+
+[[tool.version]]
 ver = "24.23.0"
 platform = "macos"
 arch = "arm64"
@@ -4554,6 +4684,71 @@ bin_paths = [
     "node-v24.0.0-win-x64/node.exe",
     "node-v24.0.0-win-x64/npm.cmd",
     "node-v24.0.0-win-x64/npx.cmd",
+]
+
+[[tool.version]]
+ver = "22.24.0"
+platform = "macos"
+arch = "arm64"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz"
+sha256 = "3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b"
+format = "tar.gz"
+bin_paths = [
+    "node-v22.24.0-darwin-arm64/bin/node",
+    "node-v22.24.0-darwin-arm64/bin/npm",
+    "node-v22.24.0-darwin-arm64/bin/npx",
+]
+
+[[tool.version]]
+ver = "22.24.0"
+platform = "macos"
+arch = "x64"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-x64.tar.gz"
+sha256 = "c31d8e8e0312aa534472f9bbc08745cc00df11ec32038a29a52c34a486478741"
+format = "tar.gz"
+bin_paths = [
+    "node-v22.24.0-darwin-x64/bin/node",
+    "node-v22.24.0-darwin-x64/bin/npm",
+    "node-v22.24.0-darwin-x64/bin/npx",
+]
+
+[[tool.version]]
+ver = "22.24.0"
+platform = "linux"
+arch = "arm64"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.xz"
+sha256 = "2c80687029b236cb3db838be270e061391b6cee0bf32ac9aa303a3f15c405152"
+format = "tar.xz"
+bin_paths = [
+    "node-v22.24.0-linux-arm64/bin/node",
+    "node-v22.24.0-linux-arm64/bin/npm",
+    "node-v22.24.0-linux-arm64/bin/npx",
+]
+
+[[tool.version]]
+ver = "22.24.0"
+platform = "linux"
+arch = "x64"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.xz"
+sha256 = "d97f6cf3dcda8aac8401ffc168b0e6b6debb387a10816752e40e4bc88de33fa2"
+format = "tar.xz"
+bin_paths = [
+    "node-v22.24.0-linux-x64/bin/node",
+    "node-v22.24.0-linux-x64/bin/npm",
+    "node-v22.24.0-linux-x64/bin/npx",
+]
+
+[[tool.version]]
+ver = "22.24.0"
+platform = "windows"
+arch = "x64"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-win-x64.zip"
+sha256 = "4263b6f719b291ceec663d4416100e745429f3981e76eb97d362409e635e3366"
+format = "zip"
+bin_paths = [
+    "node-v22.24.0-win-x64/node.exe",
+    "node-v22.24.0-win-x64/npm.cmd",
+    "node-v22.24.0-win-x64/npx.cmd",
 ]
 
 [[tool.version]]
